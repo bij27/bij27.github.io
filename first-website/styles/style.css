@@ -1,0 +1,36 @@
+html {
+  font-size: 20px;
+  font-family: "Henny Penny", system-ui;
+}
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 20px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+html {
+  background-color: #f9b76cb2;
+}
+body {
+  width: 1000px;
+  margin: 0 auto;
+  background-color: #fef8ec;
+  padding: 0 80px 80px 80px;
+  border: 3px solid black;
+}
+h1 {
+  margin: 0;
+  padding: 50px 0;
+  color: #f5a300;
+  text-shadow: 3px 3px 1px black;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 80%;
+}
